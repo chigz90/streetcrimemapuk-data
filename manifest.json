@@ -1,8 +1,8 @@
 {
-  "version": 2,
+  "version": 3,
   "schemaVersion": 2,
   "dataUpTo": "2026-06-25",
-  "generatedAt": "2026-11-25T13:04:09Z",
+  "generatedAt": "2027-01-01T14:53:35Z",
   "sourceFileDate": "2026-07-02",
   "size": 217052,
   "sha256": "b2f5b13b24b9262e3f11bc86529b9321b7d0e181c6ba6c6b5840fc36449a1ba5",
@@ -23,12 +23,12 @@
     "recordedFloods": {
       "name": "recorded_floods.json.gz",
       "url": "https://chigz90.github.io/streetcrimemapuk-data/recorded_floods.json.gz",
-      "size": 732574,
-      "sha256": "7fd920bb4ad514525fcea8a71a2a2df838df9a65c214b5b7c771ed474edbff3d"
+      "size": 733705,
+      "sha256": "9aa2639de6433737d66871516cafaf8df9e1a7ea2697d590b1179c2886e78b69"
     }
   },
   "sourceSha256": "4ffd560a948b3fb2d1026d928208f2a79ba991c0f82852112f83b1bca93a0dda",
   "sourceUrl": "https://environment.data.gov.uk/api/file/download?fileDataSetId=766cb094-b392-4bd6-a02e-f60e143f3213&fileName=Historic_Flood_Warnings.zip",
-  "recordedFloodsRelease": "This is the September 2026 release.",
+  "recordedFloodsRelease": "This is the December 2026 release.",
   "attribution": "Contains Environment Agency information © Environment Agency and/or database right. Licensed under the Open Government Licence v3.0."
 }
